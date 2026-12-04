@@ -98,13 +98,12 @@ streamlit run app.py
 4. **Inspect & Export:** Navigate across the 6 analytical tabs to inspect curve diagnostics, download high-resolution PNG figures, or export the computed log table as a `.csv` file.
 
 ---
+## Live Web Application
 
-## Deployment (Streamlit Community Cloud)
+Try **PETRO-SUITE** live in your browser (no local setup required):
 
-1. Push this repository (containing `app.py`, the 5 helper modules, and `requirements.txt` at the root) to GitHub.
-2. Sign in to [share.streamlit.io](https://share.streamlit.io) with your GitHub account and select **New app**.
-3. Choose your repository, set **Branch** to `main` and **Main file path** to `app.py`, and click **Deploy**.
-
+* **Live App URL:** [https://petro-suite-rdx.streamlit.app/](https://petro-suite-rdx.streamlit.app/)
+* **Quick Share (LinkedIn / WhatsApp):** Upload one or more `.las` files, set your top/bottom depths and petrophysical constants in the sidebar, click **Run Petrophysical Analysis**, and export high-DPI charts or processed CSV tables directly from the browser.
 ---
 
 ## Author
